@@ -1,0 +1,10 @@
+export { default as PoolBoard } from "./pool-board.vue";
+export { default as TexBoard } from "./tex-board.vue";
+export { default as LeenkBoard } from "./leenk-board.vue";
+export { default as BurnBoard } from "./burn-board.vue";
+export { default as GenerateBoard } from "./generate-board.vue";
+export { default as GetCodeBoard } from "./get-code-board.vue";
+export { default as GetCodeBtn } from "./get-code-btn.vue";
+export { default as SubmitCodeBtn } from "./submit-code-btn.vue";
+export { default as TabContentBoard } from "./tab-content-board.vue";
+export { default as LeenkBtnBoard } from "./leenk-btn-board.vue";
